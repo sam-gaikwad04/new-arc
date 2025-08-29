@@ -1,0 +1,435 @@
+
+body
+{
+  
+  background-size: cover;
+  
+}
+.navbar
+{
+
+background: linear-gradient(3.5deg, rgba(4, 4, 16, 1) 22%,rgba(133, 31, 35, 1) 100%);
+margin-bottom: 0;
+padding-bottom: 0 ;
+
+}
+
+
+
+.bg-banner {
+  background-image: url('./Images/banner2.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 87vh;       
+ 
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+  /* border: 4px solid greenyellow; */
+  padding: 60px 20px;
+ 
+}
+
+
+@media (max-width: 820px) {
+  .bg-banner {
+    min-height: 90vh  
+    /* padding: 60px 20px; */
+  }
+  .bg-banner h1
+  {
+    text-align: center !important;
+    font-size: 3rem !important;
+    padding-right: 20px !important;
+  }
+}
+
+
+  .bg-banner  h1
+    {
+
+        font-family: "Palatino Linotype", "Book Antiqua", Palatino, serif;
+      
+        letter-spacing: 0.6px;
+        word-spacing: -0.8px;
+
+        font-weight: normal;
+
+        font-style: normal;
+        font-variant: small-caps;
+        text-transform: capitalize;
+
+      align-items: center;
+      justify-content: center;
+    
+
+    }
+      
+   
+
+.jumbotron 
+{
+  background-color: transparent;
+}
+
+.jumbotron h1
+{
+  animation: name duration timing-function delay iteration-count direction fill-mode;
+}
+
+
+.card {
+  background-color: #897f7f2e;
+  background-size: cover;
+  color: #f3e7e7;
+}
+  .jumbotron .btn {
+ 
+color: rgb(255, 54, 3); font-size: 17px; line-height: 17px; padding: 9px; border-radius: 16px; font-family: Georgia, serif; font-weight: normal; text-decoration: none; font-style: normal; font-variant: normal; text-transform: none; background-image: linear-gradient(to right, rgb(28, 110, 164) 0%, rgb(35, 136, 203) 50%, rgb(20, 78, 117) 100%);  border: 2px solid rgb(28, 110, 164); display: inline-block;
+}
+ .jumbotron .btn:hover {
+background: #1C6EA4; 
+box-shadow: rgb(27, 169, 212) 5px 5px 15px 5px;}
+.btn:active {
+background: #144E75; }
+
+.video
+{
+  height: auto;
+  width: 100vw;
+}
+
+/* #bg-video {
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    object-fit: cover;
+    z-index: -1;
+} */
+
+.video-section {
+  position: relative;
+  min-height: 100vh; 
+  /* overflow: hidden; */
+}
+
+.bg-video {
+   position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -2; 
+
+}
+
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.185);
+  z-index: -1;
+}
+
+.content {
+  position: relative;
+  z-index: 1; 
+  padding: 50px;
+  text-align: center;
+  text-decoration: none;
+  
+}
+
+a
+{
+  text-decoration: none !important;
+}
+footer{
+  height: 72px;
+  max-height: auto;
+ margin: 0;
+ padding-top: 0;
+ 
+  position:relative ;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background: linear-gradient(3.5deg, rgba(4, 4, 16, 1) 22%,rgb(21, 29, 119) 100%);
+  
+
+}
+
+
+
+.card:hover
+{ 
+      transform: scale(1.05); 
+      box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4); 
+      z-index: 10;
+      box-shadow: -1px -21px 147px -16px rgba(21,29,119,0.67);
+      -webkit-box-shadow: -1px -21px 147px -16px rgba(21,29,119,0.67);
+      -moz-box-shadow: -1px -21px 147px -16px rgba(21, 29, 119, 0.67);
+      border: outset 0.09pt  rgba(32, 49, 233, 0.966);
+      border-radius: 2px;
+
+}
+
+
+
+/* gtav */
+
+.box
+{
+   width: 95%;
+   height: 100px;
+   border: solid rgb(3, 252, 86) 5px ;
+   padding: 0;
+   margin: 0;
+   outline: 0;
+   display: flex;
+   justify-content: first ;
+}
+
+.box .btn 
+{
+  background: #f3e7e7;
+  background-color: #fdfdff9d;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  font-size: larger;
+  padding: 20px;
+}
+
+.GTA h3
+{
+   font-family: "Palatino Linotype", "Book Antiqua", Palatino, serif;
+   letter-spacing: 5px;
+   color: rgb(245, 244, 243);
+}
+
+
+
+.GTA .bg-video {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -2;
+}
+
+
+.gta-image
+{
+  min-width: 100%;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  position: relative;
+}
+
+.GTA .video-section {
+ 
+ position: relative;
+  
+}
+
+.sticky-img {
+  position: -webkit-sticky;
+  position: sticky;
+  top: 80px; 
+  z-index: 5;
+  max-width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+
+@media (max-width:576px)
+{
+  .GTA .video-section
+  {
+    min-height: auto;
+    padding: 20px ;
+  }
+}
+
+.gta-2
+{
+  display: flex;
+  width: 100%;
+  height: 100%;
+  position: fixed;
+
+}
+
+.body {
+  margin: 0;
+  padding: 0;
+  background: url("./Images/gtavbg33.jpeg") no-repeat center center fixed;
+  background-size: cover;
+  font-family: sans-serif;
+}
+
+.bg-png {
+  min-height: 100vh; 
+  background: url("") no-repeat center center/cover fixed;
+  padding: 30px 15px;
+}
+
+h2 {
+  font-size: 1.8rem;
+  line-height: 1.6;
+}
+
+.png img {
+  max-width: 300px; 
+  border-radius: 10px;
+}
+
+
+
+/* CONTROL */
+ .wt:hover 
+{
+   background-color: rgb(247, 244, 244) !important;
+    color: black !important;
+    border: 0px !important;
+}
+
+
+/* forza */
+
+.body-f {
+  margin: 0;
+  padding: 0;
+  background: url("./Images/forzahoribg.jpeg") no-repeat center center fixed;
+  background-size: cover;
+  
+}
+
+.bg-png {
+  min-height: 100vh; 
+
+  padding: 50px 20px;
+}
+
+
+.nav-f
+{
+
+background: linear-gradient(3.5deg, rgba(4, 4, 16, 1) 22%,rgba(32, 31, 31, 0.815) 100%) !important;
+margin-bottom: 0;
+padding-bottom: 0 ;
+
+}
+
+
+.foot-f
+{
+  height: 72px;
+ margin: 0;
+ padding-top: 0;
+ 
+  position:relative ;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background: linear-gradient(3.5deg, rgba(4, 4, 16, 1) 22%,rgb(51, 44, 44) 100%) !important;
+  
+
+}
+
+.para::first-letter {
+  font-size: 4rem;   
+  color: red;      
+    font-weight:bolder;   
+}
+
+
+
+/* About section  */
+
+
+.abt-f
+{
+  height: auto;
+}
+
+
+.abt {
+  min-height: 100vh;
+  background: #0d0d0d;  
+}
+
+.neon-box {
+  width: 95%;
+  height: 99vh;
+  position: relative;
+  background: #111;
+  box-shadow: inset 0 0 10px #000;
+}
+.neon-box {
+  width: 95%;
+  height: 99vh;   
+  position: relative;
+  background: #111;
+  box-shadow: inset 0 0 10px #000;
+}
+
+
+
+.neon-box::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border: 4px solid transparent;
+  border-image: linear-gradient(90deg, #00aeff, #5503ec, #d30f7b, #bf04ee) 1;
+  border-radius: 8px;
+  box-shadow:
+    0 0 15px rgba(0,255,153,0.7),
+    0 0 25px rgba(255,0,102,0.7),
+    0 0 25px rgba(0,204,255,0.7),
+    0 0 25px rgba(255,102,0,0.7);
+}
+ 
+.about-section {
+  text-align: center;
+  color: white;
+}
+
+
+@media (max-width: 576px) {
+  .neon-box {
+    width: 100%;
+    padding: 15px;
+    height: 130vh;
+  }
+
+  .about-section h1 {
+    font-size: 1.8rem;
+    letter-spacing: 3px;
+  }
+
+  .feature h4 {
+    font-size: 1.1rem;
+  }
+
+  .feature p {
+    font-size: 0.9rem;
+  }
+}
+
+
+.nav-abt
+{
+  background: linear-gradient(3.5deg, rgba(4, 4, 16, 1) 22%,rgba(100, 2, 104, 0.842) 100%);
+}
